@@ -1,0 +1,6 @@
+train: D:/Program/PBL/Pothole_Road_Damage_Detection/dataset/train/images
+val: D:/Program/PBL/Pothole_Road_Damage_Detection/dataset/valid/images
+test: D:/Program/PBL/Pothole_Road_Damage_Detection/dataset/test/images
+
+nc: 1
+names: ['pothole']
